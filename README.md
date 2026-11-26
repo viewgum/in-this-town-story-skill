@@ -20,6 +20,8 @@ It works in Claude Code, Codex, Gemini CLI, Cursor and other agents that read sk
 - **The six music cues** under the story: [music.md](skills/in-this-town-story/music.md).
 - **Two worked scripts**, beat by beat with their cue sheets: [Don't look](examples/dont-look.md) (about 82 seconds) and
   [Good aim](examples/good-aim.md) (about two minutes). Both are ours; use them to learn the beats, and post your own.
+- **One unedited run** of the skill in Claude Code, installed as a plugin, with its checker report:
+  [run-2026-11-26-weather.md](examples/run-2026-11-26-weather.md).
 
 ## Install
 
