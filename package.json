@@ -1,0 +1,14 @@
+{
+  "name": "in-this-town-story-skill",
+  "private": true,
+  "type": "module",
+  "description": "An agent skill that writes In this town and In this world story scripts, with a zero-dependency pace and line checker.",
+  "license": "CC-BY-4.0",
+  "scripts": {
+    "test": "node test.mjs",
+    "check": "node skills/in-this-town-story/check.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

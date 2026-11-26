@@ -1,0 +1,14 @@
+{
+  "name": "in-this-town-story-skill",
+  "description": "Writes In this town and In this world story scripts for vertical shorts: the rule test, the eleven measured beats, seven twist kinds, and a pace and line checker.",
+  "version": "1.0.0",
+  "author": {
+    "name": "ViewGum",
+    "email": "support@viewgum.com",
+    "url": "https://viewgum.com"
+  },
+  "homepage": "https://github.com/viewgum/in-this-town-story-skill",
+  "repository": "https://github.com/viewgum/in-this-town-story-skill",
+  "license": "CC-BY-4.0",
+  "keywords": ["in-this-town", "in-this-world", "storytelling", "script", "short-form-video", "tiktok", "youtube-shorts", "instagram-reels"]
+}

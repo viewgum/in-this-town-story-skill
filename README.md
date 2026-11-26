@@ -1,0 +1,67 @@
+# In this town story skill
+
+An agent skill that writes "In this town" and "In this world" story scripts for vertical shorts: one impossible rule, life under
+it, and the day it turns on someone the narrator loves. It tests the rule, lays the story out on eleven measured beats, picks a
+twist kind, writes the narration at the form's pace and checks it with a script checker.
+
+It works in Claude Code, Codex, Gemini CLI, Cursor and other agents that read skills, and in any chat assistant you paste
+[SKILL.md](skills/in-this-town-story/SKILL.md) into.
+
+## What is in it
+
+- **The eleven beats** with their share of the runtime and their seconds in a 60 s and a 120 s short:
+  [beats.md](skills/in-this-town-story/beats.md). The trouble lands at about 35%, the idea at about 64%, the twist near 74%.
+- **The rule test**: five questions a rule passes before it is written ([SKILL.md](skills/in-this-town-story/SKILL.md)).
+- **Seven twist kinds**, from the wording gap to the hand-over: [twists.md](skills/in-this-town-story/twists.md).
+- **A script checker** for pace and line length: rule first, words against the length aimed at (264 words a minute, so words
+  divided by 4.4 gives seconds), sentence length (a median of 7 words), where the trouble and the idea land, the last line, and
+  the endings the form never uses. Node 18 or newer, nothing to install:
+  [check.mjs](skills/in-this-town-story/check.mjs).
+- **The six music cues** under the story: [music.md](skills/in-this-town-story/music.md).
+- **Two worked scripts**, beat by beat with their cue sheets: [Don't look](examples/dont-look.md) (about 82 seconds) and
+  [Good aim](examples/good-aim.md) (about two minutes). Both are ours; use them to learn the beats, and post your own.
+
+## Install
+
+Claude Code:
+
+```bash
+claude plugin marketplace add viewgum/in-this-town-story-skill
+claude plugin install in-this-town-story-skill@viewgum-in-this-town
+```
+
+It is also listed in the [viewgum/skills](https://github.com/viewgum/skills) marketplace. Other agents that read skills:
+
+```bash
+npx skills add viewgum/in-this-town-story-skill
+```
+
+Or copy `skills/in-this-town-story` into your agent's skills folder.
+
+## Use the checker on its own
+
+```bash
+node skills/in-this-town-story/check.mjs --seconds 60 my-script.txt
+node skills/in-this-town-story/check.mjs --json my-script.txt
+cat my-script.txt | node skills/in-this-town-story/check.mjs
+```
+
+Each line is PASS, WARN or FAIL. It exits 0 when nothing fails (WARN lines are advice), 1 when something fails and 2 on bad
+input. FAIL covers only a missing rule line and the endings the form never uses (a dream, a moral, a part two, an ask to follow);
+the pace and shape thresholds are WARN, and the line-length limits (a median over 9 words, a sentence over 16) are this
+repository's own reading of the measured median of 7.
+
+## Where the numbers come from
+
+From ViewGum's guides, which measured 30 transcripts and 15 full video reads of the form: the
+[script template](https://viewgum.com/guides/in-this-world-script-template), the
+[how-to](https://viewgum.com/guides/how-to-make-in-this-town-videos) and the
+[story ideas](https://viewgum.com/guides/in-this-world-story-ideas), with sixty rules that pass the test. The two example scripts
+were checked by code against 34 transcripts (no shared run of five or six words), and their rules were searched on the web. This
+genre is crowded, so search your own rule before you post it.
+
+## License
+
+[CC BY 4.0](LICENSE). Credit "ViewGum" with a link to this repository.
+
+ViewGum also makes In this town shorts from one typed rule: https://viewgum.com/formats/in-this-town-story-maker

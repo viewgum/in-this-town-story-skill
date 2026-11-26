@@ -1,0 +1,18 @@
+{
+  "name": "viewgum-in-this-town",
+  "owner": {
+    "name": "ViewGum",
+    "email": "support@viewgum.com",
+    "url": "https://viewgum.com"
+  },
+  "description": "ViewGum's In this town story skill.",
+  "plugins": [
+    {
+      "name": "in-this-town-story-skill",
+      "source": "./",
+      "description": "Writes In this town and In this world story scripts to the eleven measured beats, and checks pace and line length.",
+      "homepage": "https://github.com/viewgum/in-this-town-story-skill",
+      "license": "CC-BY-4.0"
+    }
+  ]
+}
