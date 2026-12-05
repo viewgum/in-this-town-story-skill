@@ -62,6 +62,24 @@ From ViewGum's guides, which measured 30 transcripts and 15 full video reads of 
 were checked by code against 34 transcripts (no shared run of five or six words), and their rules were searched on the web. This
 genre is crowded, so search your own rule before you post it.
 
+## More on the form
+
+Free guides on viewgum.com, one question each:
+
+- [The voice](https://viewgum.com/guides/in-this-town-voice): the pace, the pitch and how to get it.
+- [The music](https://viewgum.com/guides/in-this-town-music): the score, the effects and music nobody can claim.
+- [Captions and editing](https://viewgum.com/guides/in-this-town-captions-and-editing): the caption style, the cut pace and the CapCut steps.
+- [The characters](https://viewgum.com/guides/in-this-town-characters): the hero, the usual cast and a cast of your own.
+- [Scary](https://viewgum.com/guides/scary-in-this-town-stories), [sad](https://viewgum.com/guides/sad-in-this-town-stories) and
+  [funny](https://viewgum.com/guides/funny-in-this-town-stories) stories: what makes each kind work, with ideas.
+- [With AI](https://viewgum.com/guides/how-to-make-in-this-town-videos-with-ai): a script prompt built on the beats, and what to check.
+- [Why some look cheap](https://viewgum.com/guides/why-in-this-town-videos-look-cheap): the checks before you post.
+- [The meme](https://viewgum.com/guides/in-this-town-meme): the story shorts and the huss, huss, huss parody.
+- [This skill in Claude Code](https://viewgum.com/guides/in-this-town-claude-skill): what it asks and how it checks a script.
+
+For horror stories told through a list of rules, see
+[viewgum/rules-horror-story-skill](https://github.com/viewgum/rules-horror-story-skill).
+
 ## License
 
 [CC BY 4.0](LICENSE). Credit "ViewGum" with a link to this repository.
