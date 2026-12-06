@@ -70,3 +70,6 @@ voice and the sound too: one young, bright, dry voice reads every line at about 
 story in six cues ([music.md](music.md)).
 
 Two worked scripts are in the repository's examples folder: Don't look (about 82 seconds) and Good aim (about two minutes).
+
+Related skills by the same authors: rules horror stories (viewgum/rules-horror-story-skill), stickman history videos
+(viewgum/stickman-history-video-skill) and quiz shorts (viewgum/quiz-shorts-skill), all on GitHub.

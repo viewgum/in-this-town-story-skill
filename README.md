@@ -77,8 +77,17 @@ Free guides on viewgum.com, one question each:
 - [The meme](https://viewgum.com/guides/in-this-town-meme): the story shorts and the huss, huss, huss parody.
 - [This skill in Claude Code](https://viewgum.com/guides/in-this-town-claude-skill): what it asks and how it checks a script.
 
-For horror stories told through a list of rules, see
-[viewgum/rules-horror-story-skill](https://github.com/viewgum/rules-horror-story-skill).
+## More skills and free tools
+
+Sibling skills, each with a template, a checker and worked examples:
+
+- [Rules horror stories](https://github.com/viewgum/rules-horror-story-skill): a horror story told through a list of rules.
+- [Stickman history videos](https://github.com/viewgum/stickman-history-video-skill): a true story acted out by stick figures,
+  every fact sourced.
+- [Quiz shorts](https://github.com/viewgum/quiz-shorts-skill): three answers, a timer and a reveal.
+
+Free tools for the finished short: [add subtitles to a video](https://viewgum.com/tools/add-subtitles-to-video) and the
+[safe zone templates](https://viewgum.com/safe-zones) that keep captions clear of each app's buttons.
 
 ## License
 
