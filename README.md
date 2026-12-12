@@ -56,7 +56,7 @@ repository's own reading of the measured median of 7.
 ## Where the numbers come from
 
 From ViewGum's guides, which measured 30 transcripts and 15 full video reads of the form: the
-[script template](https://viewgum.com/guides/in-this-world-script-template), the
+[script template](https://viewgum.com/guides/in-this-world-script-template?ref=gh-itw), the
 [how-to](https://viewgum.com/guides/how-to-make-in-this-town-videos) and the
 [story ideas](https://viewgum.com/guides/in-this-world-story-ideas), with sixty rules that pass the test. The two example scripts
 were checked by code against 34 transcripts (no shared run of five or six words), and their rules were searched on the web. This
@@ -93,4 +93,4 @@ Free tools for the finished short: [add subtitles to a video](https://viewgum.co
 
 [CC BY 4.0](LICENSE). Credit "ViewGum" with a link to this repository.
 
-ViewGum also makes In this town shorts from one typed rule: https://viewgum.com/formats/in-this-town-story-maker
+ViewGum also makes In this town shorts from one typed rule: https://viewgum.com/formats/in-this-town-story-maker?ref=gh-itw
