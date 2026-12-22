@@ -7,6 +7,9 @@ twist kind, writes the narration at the form's pace and checks it with a script 
 It works in Claude Code, Codex, Gemini CLI, Cursor and other agents that read skills, and in any chat assistant you paste
 [SKILL.md](skills/in-this-town-story/SKILL.md) into.
 
+Have a finished script? [ViewGum](https://viewgum.com/?ref=gh-itw), which makes this skill, can read your own script word for word
+and make a captioned vertical short around it. You see the price before it starts.
+
 ## What is in it
 
 - **The eleven beats** with their share of the runtime and their seconds in a 60 s and a 120 s short:
@@ -55,27 +58,29 @@ repository's own reading of the measured median of 7.
 
 ## Where the numbers come from
 
-From ViewGum's guides, which measured 30 transcripts and 15 full video reads of the form: the
-[script template](https://viewgum.com/guides/in-this-world-script-template?ref=gh-itw), the
-[how-to](https://viewgum.com/guides/how-to-make-in-this-town-videos) and the
-[story ideas](https://viewgum.com/guides/in-this-world-story-ideas), with sixty rules that pass the test. The two example scripts
-were checked by code against 34 transcripts (no shared run of five or six words), and their rules were searched on the web. This
-genre is crowded, so search your own rule before you post it.
+From ViewGum's own reading of the form: 30 transcripts measured and 15 videos read in full. The two example scripts were checked by
+code against 34 transcripts (no shared run of five or six words), and their rules were searched on the web. This genre is crowded,
+so search your own rule before you post it.
 
-## More on the form
+## From script to finished short
 
-Free guides on viewgum.com, one question each:
+Free pages on viewgum.com that fit any narrated short:
 
-- [The voice](https://viewgum.com/guides/in-this-town-voice): the pace, the pitch and how to get it.
-- [The music](https://viewgum.com/guides/in-this-town-music): the score, the effects and music nobody can claim.
-- [Captions and editing](https://viewgum.com/guides/in-this-town-captions-and-editing): the caption style, the cut pace and the CapCut steps.
-- [The characters](https://viewgum.com/guides/in-this-town-characters): the hero, the usual cast and a cast of your own.
-- [Scary](https://viewgum.com/guides/scary-in-this-town-stories), [sad](https://viewgum.com/guides/sad-in-this-town-stories) and
-  [funny](https://viewgum.com/guides/funny-in-this-town-stories) stories: what makes each kind work, with ideas.
-- [With AI](https://viewgum.com/guides/how-to-make-in-this-town-videos-with-ai): a script prompt built on the beats, and what to check.
-- [Why some look cheap](https://viewgum.com/guides/why-in-this-town-videos-look-cheap): the checks before you post.
-- [The meme](https://viewgum.com/guides/in-this-town-meme): the story shorts and the huss, huss, huss parody.
-- [This skill in Claude Code](https://viewgum.com/guides/in-this-town-claude-skill): what it asks and how it checks a script.
+- [How to script a Short that holds attention](https://viewgum.com/guides/how-to-script-a-short): the first line, the beats and an
+  ending that stops on time.
+- [Script length calculator](https://viewgum.com/tools/script-length-calculator): how long your words take to read, and the length
+  limits of Shorts, TikTok and Reels.
+- [Storyboard maker](https://viewgum.com/tools/storyboard-maker): vertical panels with notes and seconds, saved as one picture.
+- [How to add captions](https://viewgum.com/guides/how-to-add-captions-to-tiktok-reels-and-shorts) in TikTok, Reels and Shorts.
+
+Making shorts for a business instead of a story channel? Start here:
+
+- [Scripts by type of business](https://viewgum.com/guides/short-video-scripts-by-type-of-business): fill-in 30-second scripts for
+  a salon, a restaurant, a dentist, a plumber and more, also as a skill in
+  [small-business-video-scripts](https://github.com/viewgum/small-business-video-scripts).
+- [How to write a video script for a local business](https://viewgum.com/guides/how-to-write-a-video-script-for-a-local-business):
+  the four parts, and how many words fit.
+- [Short video formats for businesses](https://viewgum.com/formats/for-businesses), each with an example.
 
 ## More skills and free tools
 
@@ -92,5 +97,3 @@ Free tools for the finished short: [add subtitles to a video](https://viewgum.co
 ## License
 
 [CC BY 4.0](LICENSE). Credit "ViewGum" with a link to this repository.
-
-ViewGum also makes In this town shorts from one typed rule: https://viewgum.com/formats/in-this-town-story-maker?ref=gh-itw
